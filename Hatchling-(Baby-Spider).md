@@ -1,0 +1,1 @@
+The hatchling is the baby variant of the spider they can be found in the spider nest biome in spider eggs
