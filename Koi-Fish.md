@@ -1,0 +1,1 @@
+Koi are a new freshwater fish found in the cherry blossom biome (if water is near) they have no real differences other than that they drop Raw Koi Fish which cannot be cooked.
