@@ -1,0 +1,1 @@
+The Soul Collector is found in soulsand valleys 
