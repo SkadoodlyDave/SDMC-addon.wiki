@@ -1,0 +1,1 @@
+The Beetle is a new bug that drops the Beetle Scute aswell as bugmeat 
