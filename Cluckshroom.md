@@ -1,0 +1,1 @@
+The Cluckshroom is a chicken variant much like the Mooshroom is a variant of the Cow, found in the Mushroom Islands though they can be obtained by striking a Chicken with lightning there are 2 variants, the Red spawns natrually but the Brown must be obtained by striking the Red with lightning,
