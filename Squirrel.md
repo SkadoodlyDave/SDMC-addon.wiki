@@ -1,0 +1,1 @@
+The squirrel is a new woods mob with 2 variants
