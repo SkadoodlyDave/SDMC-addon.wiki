@@ -1,0 +1,1 @@
+The Illusioner is a new illager type 
