@@ -1,0 +1,1 @@
+The Wandering Inventor is a new Wandering Trader type that can be found in most biomes in the overworld, they trade for different alloys and redstone components as well as goggles, brass golems and copper golems 
