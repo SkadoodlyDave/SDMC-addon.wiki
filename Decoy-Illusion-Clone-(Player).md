@@ -1,0 +1,1 @@
+upon death the illusioner drops a Bottle of Decoy a new potion type 
