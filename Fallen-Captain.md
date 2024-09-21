@@ -1,0 +1,1 @@
+The Fallen Captain is a stronger variant of the Sunken, they don a captains hat and cutlass, they can also summon the Sunken to help them in combat, due to their hat they do not burn in the sun 
