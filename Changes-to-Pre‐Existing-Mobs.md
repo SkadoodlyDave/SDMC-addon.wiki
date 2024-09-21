@@ -1,0 +1,1 @@
+this addon also changes some of the preexisting mobs in the game adding new mechanics 
