@@ -1,0 +1,1 @@
+The Moobloom are a new type of cow that have flowers on their backs, there are currently 3 variants; The Moobloom, The Moolip and the Moobell
