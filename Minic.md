@@ -1,0 +1,1 @@
+The Minic is the baby variant of the Mimic
