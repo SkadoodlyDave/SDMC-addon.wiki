@@ -1,0 +1,1 @@
+The Chainful is a mob that spawns alongside the Chained they deal severe knockback and will hop around and eat with their youngest much like frogs 
