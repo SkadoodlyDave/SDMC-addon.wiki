@@ -1,0 +1,1 @@
+The Ember is a creeper variant found in the Charred Wastelands 
