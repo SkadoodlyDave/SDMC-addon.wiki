@@ -1,0 +1,1 @@
+The Nuclear Power Brass Golem is a golem that can be crafted or bought from the Travelling Inventor 
