@@ -1,0 +1,1 @@
+The Jester is a new illager type
