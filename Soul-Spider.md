@@ -1,0 +1,1 @@
+Resembling the Bone Spider from MCE they shoot sharp shards of bone which can be used to craft the Bone Toolset 
