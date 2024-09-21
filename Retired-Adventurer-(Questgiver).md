@@ -1,0 +1,1 @@
+The Retired Adventurer/Questgiver is a Wandering Trader variant
