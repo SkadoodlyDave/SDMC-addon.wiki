@@ -1,0 +1,1 @@
+Tropical Slime are a new slime variant found in beaches and Oceans
