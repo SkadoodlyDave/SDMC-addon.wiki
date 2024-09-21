@@ -1,0 +1,1 @@
+The Rare Blue Cod is... a rare blue cod resembling the old texture, they drop the Raw Blue Cod that can be cooked into Cooked Cod
