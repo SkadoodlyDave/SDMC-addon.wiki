@@ -1,1 +1,0 @@
-The Baker is a new Wandering Trader type found around your minecraft world, that trade sweet treats (both vanilla and addon) and items used to craft other foods, they also trade you the infamous "wooden spoon" 
