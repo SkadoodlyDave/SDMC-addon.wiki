@@ -1,0 +1,1 @@
+The Sunken Skeleton is a skeleton variant found in the ocean they can also be summoned by the Fallen Captain, they do not drown but also do not swim, they move along the ocean floor and will burn on land, they come in 3 different coral colour variants
