@@ -1,0 +1,1 @@
+The Jelly Cube is the end relative of the slime 
