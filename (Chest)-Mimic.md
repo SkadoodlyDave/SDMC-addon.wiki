@@ -1,0 +1,1 @@
+The Chest Mimic is a frog like mob 
