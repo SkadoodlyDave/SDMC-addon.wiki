@@ -1,0 +1,1 @@
+The Bubblefish is a unique fish mob that shoot their enemies with bubble projectiles that cause them to float upwards and eventually fall back into the water, they change from blue to purple on land as they become depreausrised, they drop raw bubblefish and bubble blast upon death
