@@ -1,0 +1,1 @@
+The Skeletal Wolf is a wolf variant that spawns rarely at night in forest and plains biomes, despite being a skeleton they are not hostile and will only attack if they are attacked first
