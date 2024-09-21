@@ -1,0 +1,1 @@
+The Red Panda is an adorable fox like mob 
