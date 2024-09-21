@@ -1,0 +1,1 @@
+The Chained is a large mob found in the soulsand valley 
