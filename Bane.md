@@ -1,0 +1,1 @@
+The Bane is the ender relative of the Blaze/Breeze, they have shields with eyes known as Bane Blockers 
