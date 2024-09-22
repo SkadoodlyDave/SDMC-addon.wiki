@@ -60,8 +60,6 @@ this section features links to information about each of the mobs included in th
 * [Brass Golem (Steam)](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Brass-(Steam)-Golem)
 * [Brass Golem (Nuclear)](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Brass-(Nuclear)-Golem)
 
-
-
 ### Nether and End mobs
 * [Bane](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Bane)
 * [Enderflight](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Enderflight)
