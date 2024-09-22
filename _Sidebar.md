@@ -1,3 +1,4 @@
-# mobs
-# items
-# blocks
+# Mobs
+# Items
+# Blocks
+# Armour
