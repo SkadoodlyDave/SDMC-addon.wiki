@@ -29,6 +29,7 @@ this section features links to information about each of the mobs included in th
 * [Krill and Shrimp](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Krill--and-Shrimp)
 * [Rare Blue Cod](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Rare-Blue-Cod)
 * [Worm](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Worm)
+* [Slither](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Slither)
 
 ### Overworld Hostile Mobs 
 * [Dusted](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Dusted)
