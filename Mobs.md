@@ -59,9 +59,16 @@ this section features links to information about each of the mobs included in th
 * [Copper Golem](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Copper-Golem)
 * [Brass Golem (Steam)](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Brass-(Steam)-Golem)
 * [Brass Golem (Nuclear)](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Brass-(Nuclear)-Golem)
-* [Jelly Cube](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Jelly-Cube-(end-slime))
+
 
 
 ### Nether and End mobs
 * [Bane](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Bane)
-*[Enderflight](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Enderflight)
+* [Enderflight](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Enderflight)
+* [Jelly Cube](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Jelly-Cube-(end-slime))
+* [Watchbug](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Watchbug-(Telebug))
+* [The Chained](https://github.com/SkadoodlyDave/SDMC-addon/wiki/The-Chained)
+* [Chainful](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Chainful)
+* [Lost Soul](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Lost-Soul)
+* [Soul Collector](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Soul-Collector)
+* [Soul Spider](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Soul-Spider)
