@@ -1,9 +1,3 @@
-Mobs
-***
-
-Items
-***
-
-Blocks
-
-***
+# mobs
+# items
+# blocks
