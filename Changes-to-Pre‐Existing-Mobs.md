@@ -11,6 +11,7 @@ If 2 spiders are fed Bug Meat they will breed and spawn a Hatchling, Spider eggs
 If 2 squid are fed Shrimp or Krill they will breed and spawn a baby squid, this makes Ink Sacs renewable.
 If 2 glow squid are fed lichen they will breed and spawn a baby glow squid, this makes Glow Ink Sacs renewable.
 
+### Zombie to Drowned via Bubblefish 
 ### Zombie to Chilled via Stray
 ### Charred to Wither Skeletons
 ### Wither Skeletons drop Wither Bones
