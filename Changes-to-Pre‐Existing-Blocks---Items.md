@@ -2,7 +2,7 @@
 Nether Wart and Nether Wart Block renamed to Crimson Wart and Crimson Wart Block for consistency
 
 ### Warped Wart Block changes
-Warped wart block can now be crafted from warped wart
+Warped wart block can now be crafted from warped wart, you can now craft blue netherbrick and its variants from warped wart
 
-### Bright Prismarine, Nether Brick and Purpur Block
-crafted using Glow Ink Sacs.
+### Bright Prismarine, Netherbrick and Purpur Block
+crafted using Glow Ink Sacs in the same recipe as Dark Prismarine, you can also now craft Dark Netherbrick (+ variants) and Purpur 
