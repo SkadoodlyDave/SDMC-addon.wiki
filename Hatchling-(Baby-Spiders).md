@@ -1,0 +1,1 @@
+Hatchlings are the baby variants of all spider types
