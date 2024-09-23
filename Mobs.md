@@ -54,7 +54,9 @@ this section features links to information about each of the mobs included in th
 * [Wandering Baker](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Wandering-Baker)
 * [Wandering Inventor](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Wandering-Inventor)
 * [Wandering Questgiver](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Wandering-Questgiver)
-* [Wandering Trader Llama](https://github.com/SkadoodlyDave/SDMC-addon/wiki/(Wandering)-Inventor-Llama)
+* [Mystery Merchant](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Mystery-Merchant)
+* [Trader Pets](https://github.com/SkadoodlyDave/SDMC-addon/wiki/(Wandering)-Inventor-Llama)
+
 
 ### Golems
 * [Copper Golem](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Copper-Golem)
