@@ -20,11 +20,14 @@ Rabbits and foxes will run to avoid scarecrows and living scarecrows, this preve
 ### Wither Skeletons drop Wither Bones-
 Wither skeletons now also drop black/charcoal bones which can be used to create black dye, charcoal, black bone blocks and regular bones. 
 
-### Skeletons to Charred via Ember -
-If a skeleton is blown up by an Ember they will turn into charred
-
 ### Witch to Crow transformation -
-if struck by lightning witches will turn into crows 
+if struck by lightning witches will turn into crows as a sort of easter egg to folklore about witches and crows, not really useful but fun nonetheless.
+
+### All bug/insects/arthropods (excluding bees) now drop Bugmeat
+Spiders of all variety, silverfish and endermite now drop bugmeat rarely. This is consistent with the new bug mobs added, gives more use to these creatures, makes breeding spiders quicker and gives you an extra food source.
+
+### Zombie Horses improvements -
+Zombie Horses are now found naturally, rarely. and are now rideable, tameable and breedable, they drop rotten flesh upon death and will sometimes be ridden by zombies.
 
 
 
