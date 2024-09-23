@@ -11,13 +11,27 @@ If 2 spiders are fed Bug Meat they will breed and spawn a [Hatchling](https://gi
 If 2 squid are fed [Krill or Shrimp](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Krill--and-Shrimp) they will breed and spawn a baby squid, this makes Ink Sacs renewable.
 If 2 glow squid are fed lichen they will breed and spawn a baby glow squid, this makes Glow Ink Sacs renewable.
 
-### Zombie to Drowned via Bubblefish 
+### Zombie to Drowned via Bubblefish -
 If a zombie is struck by a [Bubblefish](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Bubblefish) they will "drown" and turn into drowned.
 
-### Zombie to Chilled via Stray
-### Charred to Wither Skeletons
-### Wither Skeletons drop Wither Bones
-### Skeletons to Charred via Ember 
-### Rabbits and Foxes are deterred by Scarecrows
-### Witch to Crow transformation 
+### Rabbits and Foxes are deterred by Scarecrows -
+Rabbits and foxes will run to avoid scarecrows and living scarecrows, this prevents them trampling crops
+
+### Wither Skeletons drop Wither Bones-
+Wither skeletons now also drop black/charcoal bones which can be used to create black dye, charcoal, black bone blocks and regular bones. 
+
+### Skeletons to Charred via Ember -
+If a skeleton is blown up by an Ember they will turn into charred
+
+### Witch to Crow transformation -
+if struck by lightning witches will turn into crows 
+
+
+
+
+### zombie to chilled via snow golem
 ### Mimicreeper and Creepers
+### Charred to Wither Skeletons -
+if struck by a blaze they will convert to wither skeletons, this makes them technically renewable (?)
+or
+if struck by wither/wither skeletons they will convert to wither skeletons, while this means you would have to create a wither already, it does make 
