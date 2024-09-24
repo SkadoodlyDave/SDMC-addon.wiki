@@ -4,7 +4,7 @@ this section features links to information about each of the mobs included in th
 
 ### Overworld Mobs 
 
-* [Muddy Pigs](https://github.com/SkadoodlyDave/IDDK/wiki/Pigs)
+* [Muddy Pigs](https://github.com/SkadoodlyDave/IDDK/wiki/Muddy-Pig)
 * [Tropical Slime](https://github.com/SkadoodlyDave/IDDK/wiki/Tropical-Slime)
 * [Crows and Ravens](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Crows-and-Ravens)
 * [Beetles](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Beetles)
