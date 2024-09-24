@@ -1,1 +1,0 @@
-the muddy pig has 2 variants, **mangrove mud** and **wet mud**
