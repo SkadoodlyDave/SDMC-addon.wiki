@@ -1,1 +1,0 @@
-The Inventor Llama is a llama variant with a red carpet pattern that spawns when the Wandering Inventor is placed in the world
