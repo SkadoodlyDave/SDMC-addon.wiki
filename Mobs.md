@@ -47,6 +47,7 @@ this section features links to information about each of the mobs included in th
 ### Illager Types
 * [Illusioner](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Illusioner)
 * [Jester](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Jester)
+* [Sculkist](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Sculkist)
 * [Illusion Clone (Illusioner Decoy)](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Illusion-Clone-(Illusioner))
 * [Illusion Clone (Player Decoy)](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Illusion-Clone-(Player))
 
