@@ -1,0 +1,1 @@
+this addon adds various new biomes as well as adding new features to the pre-existing biomes.
