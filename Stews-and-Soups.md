@@ -1,4 +1,4 @@
-There are 5 new stew introduced with this addon each with different effects positive or negative 
+There are 5 new stew introduced with this addon;
 
 Nethershroom
 Vile 
@@ -6,8 +6,9 @@ Glow
 Spicy Chilli 
 Slither 
 
-There is also a new soup 
+There are also 2 new soups; 
 
+Pumpkin
 Bug 
 
-both beetroot and bug soup can be crafted in a cup (the result is a Cup of ... Soup) as an alternative to bowls.
+all soup (beetroot, pumpkin and bug) can be crafted in a bowl or Ceramic Cup (the result is a Cup of ... Soup) as an alternative to bowls.
