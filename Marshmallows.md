@@ -1,3 +1,5 @@
+![1727863695454](https://github.com/user-attachments/assets/cfd66894-ab22-4cd5-939e-c7df360ff6ec)
+
 Marshmallows are a craftable food made from sugar.
 
 Marshmallows can be roasted on a campfire or in a furnace, using a furnace is faster than a campfire 
