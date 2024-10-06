@@ -1,0 +1,1 @@
+Blue and Packed Ice can be crafted into chiseled and brick variants 
