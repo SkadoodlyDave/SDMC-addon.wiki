@@ -1,0 +1,1 @@
+cocoa beans can now be crafted into a chocolate bar 
