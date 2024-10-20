@@ -1,0 +1,1 @@
+The sniffer can now be ridden, it will follow the new "Torchflower Seed on a Stick" 
