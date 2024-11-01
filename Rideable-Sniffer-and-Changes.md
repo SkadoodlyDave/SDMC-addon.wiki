@@ -1,1 +1,3 @@
-The sniffer can now be ridden, it will follow the new "Torchflower Seed on a Stick" 
+The Sniffer can now be ridden, it will follow the new "Torchflower Seed on a Stick" Snifffers are slow but can be given a boost similar to pigs, they can however be ridden on water and have a good hitbox meaning smaller hostiles such as zombies cannot reach the player, they also have 2 rider spaces.
+
+Sniffers will at some point be able to dig up more plants though for now these are only accesable through commands or the creative inventory. 
