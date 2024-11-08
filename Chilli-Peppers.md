@@ -1,3 +1,4 @@
+## Obtaining 
 Pepper Plants are new crops found in deserts or via trading with the wandering baker.
 
 The Pepper plant has **5 stages**, it will not drop anything in its imature stages, **in its third and fourth it will drop 0-2 pepper seeds** and then **in its final stage it will drop 1-3 Chilli Pepper and 1-4 pepper seed.**
