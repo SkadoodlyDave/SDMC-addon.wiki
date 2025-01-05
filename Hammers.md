@@ -25,7 +25,7 @@ The other player-made hammers are crafted from various new ores, alloys and othe
 
 There are also 3 hammers which are not craftable and only attainable though mob drops/trading
 
-Jester's Hammer - gives the player jump boost and a powerful blast 
+Jester's Hammer - gives the player jump boost and has a powerful attack strength. 
 Hedgehog Hammer - gives the player a single gold nugget for every hit on a mob
 Storm Lander - summon a powerful blast of lighting and gives the player a slight jump boost, the melee is weak.
 
