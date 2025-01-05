@@ -13,3 +13,18 @@ Netherite
 
 The other player-made hammers are crafted from various new ores, alloys and other items
 
+Bronze
+Silver
+Amethyst 
+Topaz
+Meteorite 
+Rose-Gold
+Bone 
+
+There are also 3 hammers which are not craftable and only attainable though mob drops/trading
+
+Jester's Hammer - gives the player jump boost and a powerful blast 
+Hedgehog Hammer - gives the player a single gold nugget for every hit on a mob
+Storm Lander - summon a powerful blast of lighting and gives the player a slight jump boost, the melee is weak.
+
+
