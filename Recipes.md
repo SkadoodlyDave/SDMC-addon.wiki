@@ -13,11 +13,16 @@ Many pre-existing items have been given new crafting recipes.
 •(8) regular Prismarine can be crafted into Dark Prismarine by surrounding 1 ink sac with 8 prismarine 
 
 
+
 ***
 
+• Clay Cup is crafted with 5 Clay in a U shape 
+• Ceramic Cup is created by cooking a Clay Cup in a Furnace/Blaster 
 
+• The Ominous Decoy Potion is created by brewing an Ominous Bottle into a Decoy Potion
 
-• The Ominous Decoy Potion is created by brewing an Ominous Bottle into a Decoy Potion 
+• the Brass Bell is crafted with 1 Brass Ingot and 1 Brass Nugget
+• the Ominous Bell is crafted with 1 Brass Bell and 1 Ominous Potion 
 
 [Section needs work]
 • Chocolate Milk is crafted with 1 cup of milk and 1 Chocolate Bar (shapeless)
