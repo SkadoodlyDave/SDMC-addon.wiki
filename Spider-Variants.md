@@ -16,4 +16,4 @@ The Weaving Spider can be bred with bugmeat producing a _**Weaving Spider Hatchl
 
 ### Bone Spider
 
-**[Hatchling](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Hatchling-(Baby-Spiders)) variants of both of these Variants exist, they can spawn rarely alongside adults or spawn when 2 adults are bred. **
+**[Hatchling](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Hatchling-(Baby-Spiders)) variants of both of these Variants exist, they can spawn rarely alongside adults or spawn when 2 adults are bred.**
