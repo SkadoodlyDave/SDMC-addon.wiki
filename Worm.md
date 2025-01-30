@@ -1,1 +1,0 @@
-The Worm is a small mob found in the plains and mud lands biome, they like wet climates and will drop themselves upon "death" they are used to lure in fish 
