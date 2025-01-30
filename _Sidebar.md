@@ -1,8 +1,2 @@
 # [Mobs](https://github.com/SkadoodlyDave/IDDK/wiki/Mobs)
-# Items
-* Food
-* Drops
-* Craftable
-* Ores
-# Blocks
-# Armour/Weapons
+# [Removed/Unadded Features](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Removed-Unadded-Features-List)
