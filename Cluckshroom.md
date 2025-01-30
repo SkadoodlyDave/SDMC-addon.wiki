@@ -10,12 +10,14 @@
 
 * The Brown Cluckshroom is only avaliable by striking a Red Cluckshroom with lightning and does not spawn natrually
 
-### Health and Drops
+## Health and Drops
+
 
 ### The Cluckshroom will drop:
-1 Red/Brown Mushroom (depending on the variant)
-0-2 Regular Feathers
-1 Raw Chicken 
-### Known Issues
+* 1 Red/Brown Mushroom (depending on the variant)
+* 0-2 Regular Feathers
+* 1 Raw Chicken 
+
+## Known Issues
 
 * The Mushrooms that appear on the Cluckshroom's back in MCE do not render in this addon due to limitations and therefore cannot be sheared. This is not a concern currently.
