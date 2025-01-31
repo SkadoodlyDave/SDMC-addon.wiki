@@ -6,7 +6,7 @@
 
 Hatchlings are the baby versions of all spider types including the [Weaving and Bone Spider](https://github.com/SkadoodlyDave/SDMC-addon/wiki/Spider-Variants) they are found in their respective biomes alongside their adult variants though they are rarer than their adult counterparts.
 
-They can also be spawned when 2 adult spiders (of the same type) are bred together.
+They can also be spawned when 2 adult spiders (of the same type) are bred together. This applies to the vanilla variants also.
 
 The regular variant can be spawned when a Spider Egg Block is broken. These blocks currently only exist in creative however.
 
