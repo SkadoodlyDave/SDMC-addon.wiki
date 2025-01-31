@@ -11,7 +11,7 @@ Here is a list of various items, mobs, blocks and features that were scrapped co
 * Soul Mushroom
 * Glowing Mushroom
 * Calcite Bricks and Chiselled Calcite
-*Worms
+* Worms
 
 (Mooblooms and Muddy Pigs may be removed at some point)
 
@@ -35,6 +35,7 @@ Here is a list of various items, mobs, blocks and features that were scrapped co
 * Jelly Boots and Bricks
 * Creeper Plant
 * Chocolate Cake
+* Robins/Birds
 
 
 
