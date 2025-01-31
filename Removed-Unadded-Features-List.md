@@ -12,6 +12,7 @@ Here is a list of various items, mobs, blocks and features that were scrapped co
 * Glowing Mushroom
 * Calcite Bricks and Chiselled Calcite
 * Worms
+* Ferrets
 
 (Mooblooms and Muddy Pigs may be removed at some point)
 
