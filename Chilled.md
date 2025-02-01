@@ -1,1 +1,0 @@
-The Chilled is a frozen variant of the zombie found in ice/snow biomes 
