@@ -1,1 +1,0 @@
-The Brass Golem is a golem type that can be crafted or bought from the Traveling Inventor
