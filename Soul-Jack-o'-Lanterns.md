@@ -1,1 +1,0 @@
-if you use a Soul Torch instead of a Regular Torch / Candle you will create a Soul Jack o' Lantern. aside from the blue appearance this variant has a weaker glow and cannot be used in crafting of golems.  
