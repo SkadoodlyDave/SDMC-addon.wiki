@@ -1,1 +1,0 @@
-The Copper Golem is a new golem type that can be crafted or bought from the Travelling Inventor
