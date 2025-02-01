@@ -1,1 +1,0 @@
-The Charred is a skeleton variant found in the Charred Wastelands
