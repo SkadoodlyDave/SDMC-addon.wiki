@@ -1,1 +1,0 @@
-A rare winter llama variant
