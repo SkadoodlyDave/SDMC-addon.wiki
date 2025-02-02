@@ -16,6 +16,7 @@ Here is a list of various items, mobs, blocks and features that were scrapped co
 * Copper Golem
 * Sculkager
 (Mooblooms and Muddy Pigs may be removed at some point)
+Soul Soup
 
 ### Unadded (May be added at some point):
 
