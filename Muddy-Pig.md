@@ -1,10 +1,16 @@
-Muddy Pigs are pig variants found in mudlands, mangrove and regular swamps (the brown mud variant spawns in mudlands and regular swamps and the "grey" mud variant spawns in mangrove swamps) they act the same as regular pigs except that they are just ever so slightly slower.
+### Muddy Pig
+Muddy Pigs are pig variants that spawn in mudlands, mangrove and regular swamps they act the same as regular pigs except that they are just ever so slightly slower.
 
+![sd_muddypig](https://github.com/user-attachments/assets/b8e1fc7e-4223-48d8-aa5c-02deac995f21)
+
+### Health
 They have 10 hearts (
 ![1727864750341](https://github.com/user-attachments/assets/97fef926-4142-41c6-8ee4-0763b26f5d07)
 ) same as regular pigs
 
-They drop porkchops and their respective mud block.
+### Drops 
+They drop 1-2 Porkchops and Wet Mud Blocks
 
-They are bred and ridden the same  way as regular pigs.
+### Breeding
+They are bred and ridden with carrots and saddles just like ordinary pigs
 
