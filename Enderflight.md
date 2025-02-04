@@ -1,1 +1,0 @@
-The Enderflight are bugs found in the end, they consume chorus fruit and will drop their Chorus Lamp on death
