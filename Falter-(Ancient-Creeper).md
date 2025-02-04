@@ -1,1 +1,0 @@
-The Falter is a creeper variant found rarely in caves and most biomes said to have gone too long without dying making its body fragile and weak
