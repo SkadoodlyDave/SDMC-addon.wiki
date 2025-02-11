@@ -1,22 +1,23 @@
 SDMC also introduces various new potions 
 
 Potion of;
-* Levitation
-* The Shulk Master
-* Resistance
-* Fatal Poison
-* Decoy
-* Blindness
-* Hunger
-* Haste
-* Mining Fatigue
-* Health Boost
-* Saturation
-* Pressure
-* The Golden Touch
-* Swarming
-* Freezing
-* The Mountain King
-* Ominous Decoy Potion
-* Soul in a Bottle
+* Levitation - Temporary Levitation best paired with slow falling 
+* The Shulk Master - 
+* Resistance - Gives the Player Resistance 
+* Fatal Poison - Kills the player even with full health, for those desperate situations 
+* Decoy - Summons 4 Player Decoys and gives the player invisibility for a quick getaway 
+* Blindness - Temporary Blindness but increased Strength 
+* Hunger - Gives the player Severe Hunger (really just useful in creative or if you really want to eat)
+* Haste - Increases Mining Speed for a short burst 
+* Mining Fatigue - Decreases Mining Speed
+* Health Boost - adds additional hearts to the players stats
+* Saturation 
+* Pressure - Prevents the player from being able to jump 
+* The Golden Touch - Gives the player gold!...but also Nausea and Poison!
+* Swarming - Summons BEES 
+* Freezing - slows the player down and takes damage 
+* The Mountain King - Prevents sinking into Powdered Snow and gives increased Strength 
+* Ominous Decoy Potion - used to summon the Illusioner (?)
+* Soul in a Bottle - gives the player an additional Heart as well as Instant Regen
  
+• Potion of Confusion? could give the player Nausea
