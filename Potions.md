@@ -21,3 +21,7 @@ Potion of;
 * Soul in a Bottle - gives the player an additional Heart as well as Instant Regen
  
 • Potion of Confusion? could give the player Nausea
+
+The Warped Potion is used to create some of the potions it is made when using Warped Netherwart and a Water Bottle instead of Crimson (Normal) Netherwart. Similar to Mundane and Awkward potions it has no use except in brewing. 
+
+Potion of Chance/Roullete Potion - The Player will be given a random Positive or Negative effect 
