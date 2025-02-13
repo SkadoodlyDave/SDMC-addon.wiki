@@ -24,4 +24,6 @@ Potion of;
 
 The Warped Potion is used to create some of the potions it is made when using Warped Netherwart and a Water Bottle instead of Crimson (Normal) Netherwart. Similar to Mundane and Awkward potions it has no use except in brewing. 
 
-Potion of Chance/Roullete Potion - The Player will be given a random Positive or Negative effect 
+• Potion of Chance/Roullete Potion - The Player will be given a random Positive or Negative effect, These can be simple such as Instant Health, Regeneration or even Fatal Poison. The recipe for such an unstable potion is 1 Corrupted Ender Pearl and a Warped Bottle. This Potion will stack up to 16 but has a large cooldown. 
+
+
