@@ -12,3 +12,16 @@ new features
 * Drat Wing can be crafted into Drat Wings which function like the Feather Wings, cooked or salted.
 
 * Drat Tear can be cooked into Drat Pudding
+ghoulish gear
+* Spiked Bat
+* Drat Axe
+the lich/Necromancer
+
+ideas
+* machette
+* flesh tools
+* flesh golem
+* vampire hunter piglin
+* vampiric mobs
+* gore convertor - flesh to ash or leather
+* coffin 
