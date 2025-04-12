@@ -1,3 +1,4 @@
+**Additions**
 * Stake - lesser throwable spear with weaker damage 
 * Straw Hat - farmer/undead headgear of choice. fashionable but not very strong
 * Urn - decorative block to commemorate fallen friends or to scatter around a dungeon
@@ -18,8 +19,7 @@
 **Changes**
 * Salted Turkey - Turkey can now be salted to release its full flavour 
 * Topaz > Ichor/Ichorite - Topaz has reverted back to Ichorite 
-Ichorite is an ore found in tissue veins and ichor pockets. Ichorite Shards will drop from ore blocks and can be added to Bottles of Blood to create Bottle of Liquid Ichor. Liquid Ichor is a strong healing potion which gives the user extra hearts for a short time. Blocks of Ichorite are unlike other ore blocks as they are soft. Ichorite Blocks can be turned into liquid ichor when put in a furnace. Ichorite Tools and armour have been removed.
+_Ichorite is an ore found in tissue veins and ichor pockets. Ichorite Shards will drop from ore blocks and can be added to Bottles of Blood to create Bottle of Liquid Ichor. Liquid Ichor is a strong healing potion which gives the user extra hearts for a short time. Blocks of Ichorite are unlike other ore blocks as they are soft. Ichorite Blocks can be turned into liquid ichor when put in a furnace._
+* Ichorite Tools and armour have been removed.
 
-* Drat 
-* Eyeder
 
