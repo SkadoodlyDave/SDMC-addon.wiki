@@ -22,4 +22,11 @@
 _Ichorite is an ore found in tissue veins and ichor pockets. Ichorite Shards will drop from ore blocks and can be added to Bottles of Blood to create Bottle of Liquid Ichor. Liquid Ichor is a strong healing potion which gives the user extra hearts for a short time. Blocks of Ichorite are unlike other ore blocks as they are soft. Ichorite Blocks can be turned into liquid ichor when put in a furnace._
 * Ichorite Tools and armour have been removed.
 
+**Upcoming**
+* Sapphire and Ruby parity- Sapphire is now a blue variant of ruby which gives players more choice but also more use for Sapphire.
+* Blocks for all Ore
+* Sapphire Lights- Sapphire Lamps produces a vibrant LED like glow 
+* Garnet Uses - abrasive can be used to filter/polish/cut or blast blocks and items, perhaps a Sanding Disc or Belt.
+
+
 
