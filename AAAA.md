@@ -16,6 +16,9 @@
 * Ichorite Ore Block -
 * Bottle of Blood - a vial vile. used to create Bottles of Ichor when Ichorite shards are added to it in brewing
 
+**Consistency** 
+* Apple Juice - apples can now be used to create apple juice
+
 **Changes**
 * Salted Turkey - Turkey can now be salted to release its full flavour 
 * Topaz > Ichor/Ichorite - Topaz has reverted back to Ichorite 
