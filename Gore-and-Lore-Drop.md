@@ -1,6 +1,13 @@
 the gore and lore drop is an update that focuses on the nether 
 
-changes
+**Mobs**
+_-changes to pre-existing mobs_
+
+Coyotes recieved a slight change 
+
+
+
+
 * "Topaz" is once again "Ichorite" (this applies to all Topaz items)
 * Ichorite Tools removed
 
